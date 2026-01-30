@@ -1,0 +1,223 @@
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#fff6f2,#ffe3d8);
+}
+
+
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:20px;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    margin-top:40px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+button{
+    background:orange;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkorange;
+}
+
+.food-container{
+display:grid;
+grid-template-columns: repeat(3,1fr);
+gap:25px;
+padding:40px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 6px 15px rgba(0,0,0,0.15);
+transition:0.3s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+padding:10px;
+margin:0;
+}
+
+.card p{
+padding:0 10px 15px;
+color:#ff5722;
+font-weight:bold;
+}
+
+/* Nền trang */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    margin: 0;
+}
+
+/* Thanh menu */
+nav {
+    background: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Khung form */
+.container {
+    width: 500px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Input */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: orange;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkorange;
+}
+
+.order-container{
+    width:500px;
+    margin:50px auto;
+}
+
+.product-card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.quantity{
+    display:flex;
+    gap:10px;
+    margin:10px 0;
+}
+
+.quantity button{
+    width:35px;
+    height:35px;
+    border:none;
+    background:orange;
+    color:white;
+    font-size:18px;
+    border-radius:6px;
+}
+
+.quantity input{
+    width:50px;
+    text-align:center;
+}
+
+.order-btn{
+    width:100%;
+    padding:15px;
+    background:#ff5722;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    margin-top:20px;
+}
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+    padding:6px 12px;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#444;
+}
+
+nav a.active{
+    background:orange;
+}
+section img{
+display:block;
+margin:20px auto;
+}
+h2{
+color:#ff5722;
+}
+
+p{
+max-width:900px;
+margin:auto;
+}
+

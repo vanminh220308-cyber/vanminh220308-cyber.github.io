@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Ẩm Thực Quê Hương</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+<style>
+
+
+nav{
+    background:#ff5722;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:20px;
+    font-size:20px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:Arial;
+background:#f5f5f5;
+}
+
+/* MENU */
+nav{
+background:#ff5722;
+padding:15px;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* BANNER */
+header{
+height:800px;
+background:url("https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(1).jpg") center/cover;
+}
+
+/* SECTION */
+section{
+padding:60px;
+}
+
+.food-container{
+display:flex;
+flex-wrap:wrap; /* QUAN TRỌNG: tự xuống dòng */
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+width:30%;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+cursor:pointer;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+button{
+background:#ff5722;
+color:white;
+border:none;
+padding:10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* FORM */
+form{
+background:white;
+padding:30px;
+border-radius:10px;
+width:400px;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+footer{
+background:#ff5722;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* POPUP */
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+justify-content:center;
+align-items:center;
+}
+
+.modal-content{
+background:white;
+padding:30px;
+border-radius:10px;
+width:400px;
+}
+
+.close{
+float:right;
+cursor:pointer;
+font-size:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<a href="index.html" class="active">Giới thiệu</a>
+
+
+<nav>
+<a href="#introduce">Giới Thiệu</a>
+<a href="food.html">Món ăn</a>
+<a href="order.html">Đặt hàng</a>
+</nav>
+
+
+<header id="home"></header>
+
+<!-- GIỚI THIỆU -->
+<section id="introduce">
+
+<h2>🌟 Khám phá ẩm thực Quảng Bình</h2>
+
+<p style="font-size:22px; line-height:1.8">
+
+Quảng Bình không chỉ nổi tiếng với những danh thắng tuyệt đẹp mà còn được xem là 
+<strong>thiên đường ẩm thực miền Trung</strong>. Những món ăn nơi đây mang hương vị mộc mạc, 
+đậm đà nhưng lại khiến du khách nhớ mãi không quên. Hãy cùng khám phá những đặc sản 
+đang có mặt trong thực đơn của chúng tôi nhé!
+
+<br><br>
+
+<strong>🍛 Cơm Pồi – Hương vị núi rừng</strong><br>
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(2).jpg" width="500"><br>
+Cơm pồi được nấu từ giống lúa rẫy của đồng bào dân tộc, hạt cơm dẻo, thơm và có vị ngọt tự nhiên. 
+Ăn kèm muối mè hoặc thịt nướng sẽ tạo nên một bữa ăn giản dị nhưng cực kỳ đưa miệng.
+
+<br><br>
+
+<strong>🍲 Lẩu Cá Khoai – Ngọt thanh khó cưỡng</strong><br>
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(3).jpg" width="500"><br>
+Cá khoai mềm, gần như tan trong miệng. Nước lẩu chua nhẹ hòa cùng rau xanh tươi mát 
+tạo nên món ăn hoàn hảo cho những buổi tụ họp.
+
+<br><br>
+
+<strong>🌿 Gỏi Sả Sùng – Đặc sản biển cao cấp</strong><br>
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(3).jpg" width="500"><br>
+Sả sùng giòn ngọt, trộn cùng rau thơm và gia vị chua nhẹ. Đây là món ăn giàu dinh dưỡng 
+và rất được các tín đồ hải sản yêu thích.
+
+<br><br>
+
+<strong>🍜 Canh Chua Trứng Kiến – Lạ mà ngon</strong><br>
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(5).jpg" width="500"><br>
+Món ăn độc đáo của vùng núi với vị chua thanh, béo nhẹ từ trứng kiến. 
+Ai thích khám phá ẩm thực mới chắc chắn không nên bỏ qua.
+
+<br><br>
+
+<strong>🥞 Bánh Khoái – Giòn rụm hấp dẫn</strong><br>
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(6).jpg" width="500"><br>
+Vỏ bánh vàng ươm, giòn tan, bên trong là tôm thịt nóng hổi. 
+Chấm cùng nước sốt đậu phộng béo thơm — ngon đến miếng cuối cùng.
+
+<br><br>
+
+<strong>🍠 Khoai Deo – Món quà quê dân dã</strong><br>
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(7).jpg" width="500"><br>
+Khoai lang được phơi nắng tự nhiên nhiều ngày tạo nên độ dẻo và vị ngọt đậm. 
+Một món ăn vặt đơn giản nhưng khiến nhiều người “ghiền”.
+
+<br><br>
+
+<strong>🍗 Gà Nướng Muối Cheo – Đậm chất miền Trung</strong><br>
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(8).jpg" width="500"><br>
+Gà được nướng vàng ruộm, da giòn, thịt mềm và thơm. 
+Chấm với muối cheo cay nhẹ tạo nên hương vị cực kỳ bùng nổ.
+
+<br><br>
+
+<strong>🌊 Ram Đẻn Biển – Độc đáo hiếm nơi có</strong><br>
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(14).jpg" width="500"><br>
+Đẻn biển được tẩm ướp đậm đà, cuốn và chiên giòn. 
+Món ăn mang lại trải nghiệm ẩm thực mới lạ cho thực khách.
+
+<br><br>
+
+<strong>🐟 Cá Nướng – Thơm lừng than hồng</strong><br>
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(10).jpg" width="500"><br>
+Cá tươi được nướng trực tiếp trên than, giữ trọn vị ngọt tự nhiên. 
+Ăn kèm rau sống và nước chấm cay sẽ càng thêm tròn vị.
+
+<br><br>
+
+<strong>🐠 Cá Trắm Sông Son – Tinh hoa sông nước</strong><br>
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(11).jpg" width="500"><br>
+Sinh trưởng trong dòng nước sạch của sông Son, cá trắm có thịt chắc, 
+ít tanh và giàu dinh dưỡng.
+
+<br><br>
+
+<strong>🥗 Gỏi Cá Nghéo – Tươi mát khó quên</strong><br>
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(12).jpg" width="500"><br>
+Cá được chế biến khéo léo để giữ độ tươi, trộn cùng thính và rau thơm. 
+Một món gỏi thanh nhẹ nhưng cực kỳ cuốn hút.
+
+<br><br>
+
+<strong>🥟 Bánh Bèo – Bánh Lọc – Bánh Nậm</strong><br>
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(15).jpg" width="500"><br>
+Bộ ba bánh truyền thống mềm mịn, nhân đậm đà, chan nước mắm cay ngọt. 
+Đây là lựa chọn hoàn hảo cho những ai muốn thưởng thức trọn vẹn tinh hoa ẩm thực miền Trung.
+
+<br><br>
+
+✨ <em>Mỗi món ăn là một câu chuyện về con người và vùng đất Quảng Bình. 
+Chúng tôi mong rằng những hương vị này sẽ mang đến cho bạn không chỉ một bữa ăn ngon, 
+mà còn là một hành trình khám phá văn hóa đầy cảm xúc.</em>
+
+</p>
+
+<div style="
+background:#fff3e0;
+padding:25px;
+border-radius:12px;
+margin-top:40px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+">
+
+<h2 style="color:#ff5722;">🍴 Bạn đã thấy hấp dẫn chưa?</h2>
+
+<p style="font-size:20px;">
+Nếu những đặc sản Quảng Bình trên khiến bạn thích thú và muốn thưởng thức ngay,
+<b>đừng chần chừ!</b> Hãy ghé qua trang 
+<a href="food.html" style="color:#ff5722; font-weight:bold;">
+Món ăn
+</a> 
+để lựa chọn món yêu thích và đặt hàng nhanh chóng nhé!
+</p>
+
+<a href="food.html">
+<button style="
+padding:14px 28px;
+font-size:18px;
+background:#ff5722;
+border:none;
+border-radius:8px;
+color:white;
+cursor:pointer;
+">
+👉 Đặt món ngay
+</button>
+</a>
+
+</div>
+
+
+</section>
+
+<section id="contact">
+<h2>Liên hệ</h2>
+<p>📍 Địa chỉ: Quảng Bình, Việt Nam</p>
+<p>📞 SĐT: 0123 456 789</p>
+</section>
+
+
+</body>
+</html>

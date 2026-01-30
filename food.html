@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Đặc sản Quảng Bình</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<a href="food.html" class="active">Món ăn</a>
+
+<nav>
+    <a href="index.html">Giới thiệu</a>
+    <a href="food.html">Món ăn</a>
+    <a href="order.html">Đặt hàng</a>
+</nav>
+
+<!-- GIỎ HÀNG -->
+<div id="cart" style="position:fixed; top:70px; right:20px; background:white; padding:15px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.2); width:260px;">
+<h3>🛒 Giỏ hàng</h3>
+
+<ul id="cartItems"></ul>
+
+<p><b>Tổng: <span id="cartTotal">0</span> VNĐ</b></p>
+
+<button onclick="checkout()">Thanh toán</button>
+</div>
+
+<!-- MÓN ĂN -->
+<section id="food">
+<h2>Những món đặc sản Quảng Bình</h2>
+
+<div class="food-container">
+
+<div class="card">
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(2).jpg">
+<h3>Cơm Pồi</h3>
+<p>Giá: 30.000 VNĐ</p>
+<button onclick="addToCart('Cơm Pồi',30000)">Đặt món</button>
+</div>
+
+<div class="card">
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(3).jpg">
+<h3>Lẩu cá khoai</h3>
+<p>Giá:35.000 VNĐ</p>
+<button onclick="addToCart('Lẩu cá khoai',35000)">Đặt món</button>
+</div>
+
+<div class="card">
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(4).jpg">
+<h3>Gỏi sá sùng</h3>
+<p>Giá: 25.000 VNĐ</p>
+<button onclick="addToCart('Gỏi sá sùng',25000)">Đặt món</button>
+</div>
+
+<div class="card">
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(5).jpg">
+<h3>Canh chua trứng kiến</h3>
+<p>Giá: 28.000 VNĐ</p>
+<button onclick="addToCart('Canh chua trứng kiến',28000)">Đặt món</button>
+</div>
+
+<div class="card">
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(6).jpg">
+<h3>Bánh khoái</h3>
+<p>Giá: 20.000 VNĐ</p>
+<button onclick="addToCart('Bánh khoái',20000)">Đặt món</button>
+</div>
+
+<div class="card">
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(7).jpg">
+<h3>Khoai deo</h3>
+<p>Giá: 15.000 VNĐ</p>
+<button onclick="addToCart('Khoai deo',15000)">Đặt món</button>
+</div>
+
+<div class="card">
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(8).jpg">
+<h3>Gà nướng muối cheo</h3>
+<p>Giá: 22.000 VNĐ</p>
+<button onclick="addToCart('Gà nướng muối cheo',22000)">Đặt món</button>
+</div>
+
+<div class="card">
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(14).jpg">
+<h3>Ram đẻn biển</h3>
+<p>Giá: 26.000 VNĐ</p>
+<button onclick="addToCart('Ram đẻn biển',26000)">Đặt món</button>
+</div>
+
+<div class="card">
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(10).jpg">
+<h3>Cá nướng</h3>
+<p>Giá: 24.000 VNĐ</p>
+<button onclick="addToCart('Cá nướng',24000)">Đặt món</button>
+</div>
+
+<div class="card">
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(11).jpg">
+<h3>Cá trắm sông Son</h3>
+<p>Giá: 32.000 VNĐ</p>
+<button onclick="addToCart('Cá trắm sông Son',32000)">Đặt món</button>
+</div>
+
+<div class="card">
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(12).jpg">
+<h3>Gỏi cá nghéo</h3>
+<p>Giá: 23.000 VNĐ</p>
+<button onclick="addToCart('Gỏi cá nghéo',23000)">Đặt món</button>
+</div>
+
+<div class="card">
+<img src="https://dulichnewtour.vn/ckfinder/images/Tours/dacsanquangbinh/dac-san-quang-binh%20(15).jpg">
+<h3>Bánh bèo, bánh lọc, bánh nậm</h3>
+<p>Giá: 18.000 VNĐ</p>
+<button onclick="addToCart('Bánh bèo, bánh lọc, bánh nậm',18000)">Đặt món</button>
+</div>
+
+</div>
+</section>
+<section id="contact">
+<h2>Liên hệ</h2>
+<p>📍 Địa chỉ: Quảng Bình, Việt Nam</p>
+<p>📞 SĐT: 0123 456 789</p>
+</section>
+
+
+<script>
+
+let cart = [];
+let total = 0;
+
+function addToCart(name, price){
+
+    cart.push({name, price});
+    total += price;
+
+    renderCart();
+}
+
+function renderCart(){
+
+    let list = document.getElementById("cartItems");
+    list.innerHTML = "";
+
+    cart.forEach(item =>{
+        let li = document.createElement("li");
+        li.innerText = item.name + " - " + item.price + "đ";
+        list.appendChild(li);
+    });
+
+    document.getElementById("cartTotal").innerText = total;
+}
+
+function checkout(){
+
+    if(cart.length === 0){
+        alert("Giỏ hàng đang trống!");
+        return;
+    }
+
+    // lưu giỏ qua trang khác
+    localStorage.setItem("cart", JSON.stringify(cart));
+    localStorage.setItem("total", total);
+
+    // chuyển trang
+    window.location.href = "order.html";
+}
+
+
+</script>
+
+
+
+</body>
+</html>
